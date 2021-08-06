@@ -1,4 +1,4 @@
-Welcome to the Lime-Engine wiki!
+## Welcome to the Lime-Engine wiki!
 
 Interact with the side bar for info!
 
@@ -6,15 +6,15 @@ Interact with the side bar for info!
 
 **Building Lime-Engine**
 
-**Adding Songs**
+**Adding Custom Songs**
 
 **Learning the Chart Editor**
 
-**Adding Charts**
+**Adding Custom Charts**
 
 **Learning File Sources**
 
-**Adding BeatMaps**
+**Adding Custom BeatMaps**
 
 **Custom Difficulties**
 
