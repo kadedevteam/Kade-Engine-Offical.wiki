@@ -13,3 +13,13 @@ Interact with the side bar for info!
 **Adding Charts**
 
 **Learning File Sources**
+
+**Adding BeatMaps**
+
+**Custom Difficulties**
+
+**Custom Options**
+
+**Modcharts**
+
+**Adding Custom Gameplay Mechanics**
