@@ -4,13 +4,13 @@ HaxeFlixel Cheat Sheet: (Where most info was found!)
 - https://haxeflixel.com/documentation/cheat-sheet/
 
 **Index!**
-- Declaring Varaibles
-- Functions
-- Classes
-- FlxSprites
-- FlxTween
-- FlxTimer
-- FlxTrails
+- [Declaring Varaibles](https://github.com/kadedevteam/Kade-Engine-Offical-Website/wiki/A1-Haxe-2.0-Basics-%7C-Source-Code#declaring-varaibles)
+- [Functions](https://github.com/kadedevteam/Kade-Engine-Offical-Website/wiki/A1-Haxe-2.0-Basics-%7C-Source-Code#functions)
+- [Classes](https://github.com/kadedevteam/Kade-Engine-Offical-Website/wiki/A1-Haxe-2.0-Basics-%7C-Source-Code#classes)
+- [FlxSprites](https://github.com/kadedevteam/Kade-Engine-Offical-Website/wiki/A1-Haxe-2.0-Basics-%7C-Source-Code#flxsprites)
+- [FlxTween](https://github.com/kadedevteam/Kade-Engine-Offical-Website/wiki/A1-Haxe-2.0-Basics-%7C-Source-Code#flxtween)
+- [FlxTimer](https://github.com/kadedevteam/Kade-Engine-Offical-Website/wiki/A1-Haxe-2.0-Basics-%7C-Source-Code#flxtimer)
+- [FlxTrails](https://github.com/kadedevteam/Kade-Engine-Offical-Website/wiki/A1-Haxe-2.0-Basics-%7C-Source-Code#flxtrail)
 
 ## Declaring Varaibles
 
