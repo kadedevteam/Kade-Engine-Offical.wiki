@@ -8,6 +8,8 @@
 
 **Adding Custom Songs**
 
+**Adding Custom Dialog**
+
 **Learning the Chart Editor**
 
 **Adding Custom Charts**
