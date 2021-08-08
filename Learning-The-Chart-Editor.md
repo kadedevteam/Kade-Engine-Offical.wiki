@@ -111,7 +111,7 @@ in the newest update of kade you can add mid-song events in charts! despise stil
 - click "Add Event" the event should be added
 ### Removing/Saving events
 - to remove an event hove over the event with the whiteLine then click "Remove Event"
-- to save an event click the "Save Event" The Event will be added into the "Type of Event" Box
+- to save an event click the "Save Event" The Event will be added into the "List of Event" Box
 
 ![](https://media.discordapp.net/attachments/855806170966261791/874021375973658684/Screenshot_2021-08-08_153424.png)
 
