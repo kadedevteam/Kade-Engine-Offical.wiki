@@ -1,1 +1,25 @@
-Welcome to the Kade-Engine-Offical-Website wiki!
+## Welcome to the Kade-Engine wiki!
+**all documantations for kade can be found here**
+- Interact with the side bar for info!
+
+## List Of Guides:
+
+**Building Lime-Engine**
+
+**Adding Custom Songs**
+
+**Learning the Chart Editor**
+
+**Adding Custom Charts**
+
+**Learning File Sources**
+
+**Adding Custom BeatMaps**
+
+**Custom Difficulties**
+
+**Custom Options**
+
+**Modcharts**
+
+**Adding Custom Gameplay Mechanics**
