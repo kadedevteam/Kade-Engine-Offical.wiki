@@ -33,7 +33,7 @@ Now go to 'source/HealthIcon.hx' and add a new line for your character. Example:
  (‘tankman’, <- that's the name of the character. (lowercase)
 
 
- ‘[19,20 ]’, <- that's the location of the icon in ‘assets/preload/images/iconGrid.png’ the icons are ordered by starting at 0 and going from left to right. 
+ ‘[8,9 ]’, <- that's the location of the icon in ‘assets/preload/images/iconGrid.png’ the icons are ordered by starting at 0 and going from left to right. 
 
 To add a new icon in iconGrid just draw one aligned to the other ones OR use adobe animate and copy your characters head into the iconGrid and then export the iconGrid.png.
 
