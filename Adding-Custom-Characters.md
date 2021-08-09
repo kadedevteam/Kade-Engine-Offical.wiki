@@ -1,5 +1,7 @@
 ## Adding Custom Characters
 
+To add custom characters you will need to have the ability to compile the game from the source code! Info for compiling the game can be found [here](https://github.com/kadedevteam/Kade-Engine-Offical/wiki/A2-Building-Kade-Engine)!
+
 go into 'assets' and create a folder and call it whatever you want. ex:'week0'
 
 ![](https://media.discordapp.net/attachments/855806170966261791/874075063899529266/Screenshot_2021-08-08_153424.png)
