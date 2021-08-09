@@ -109,12 +109,12 @@ FlxTween is when a FlxSprite gets a animation using sheets and xmlFiles!
 
 `.animation.addByPrefix('idle', 'name of animation in xml', 24, false);` Add/stores an animation by prefix. This means it adds an animation from the xml. 'idle' is the new name of the animation that is used to play it and other stuff. "name of animation in xml" is the name of the animation in the xml that is being added. 24 is the framerate and false is if it's being looped or not. You can as many animations as you want as long as you have them in the xml.
 
-.animation.play('idle'); Plays the animation that was added. Just change 'idle' if you gave it another name. Also you might want to think about which place in the code will play this animation.
+`.animation.play('idle');` Plays the animation that was added. Just change 'idle' if you gave it another name. Also you might want to think about which place in the code will play this animation.
 
-If the animation is a character it's not .animation.play('idle'); but instead it's .playAnim('idle'); 
+If the animation is a character it's not `.animation.play('idle');` but instead it's `.playAnim('idle');` 
 
-Like in the screenshot above if you want to force an animation to play do .animation.play('idle', true);
-or if it's a character do .playAnim('idle', true); 
+Like in the screenshot above if you want to force an animation to play do `.animation.play('idle', true);`
+or if it's a character do `.playAnim('idle', true); `
 
 For example this will tween the boyfriend sprite to x = 500, y = 500, it will rotate it 40 degrees, the opacity/transparency (alpha) to 50% (0.5) and the width of the sprite to 500. 1 is the seconds the tween takes from start to finish in this case it takes 1 second.
 
