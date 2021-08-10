@@ -1,6 +1,6 @@
 ## Adding Custom Stages
 
-To add custom characters you will need to have the ability to compile the game from the source code! Info for compiling the game can be found [here](https://github.com/kadedevteam/Kade-Engine-Offical/wiki/A2-Building-Kade-Engine)!
+To add custom stages you will need to have the ability to compile the game from the source code! Info for compiling the game can be found [here](https://github.com/kadedevteam/Kade-Engine-Offical/wiki/A2-Building-Kade-Engine)!
 
 **(PLEASE READ THE CHARACTER AND WEEK GUIDES FIRST TO UNDERSTAND)**
 
