@@ -20,3 +20,5 @@ switch (curBeat)
    // credTextShit.visible = true;
 }
 ```
+
+**IF I MISSED ANYTHING PLEASE FIX IT IN A PULL REQUEST**
