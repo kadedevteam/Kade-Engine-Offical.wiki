@@ -17,6 +17,8 @@ If you dont know anything about the **Haxe 2.0** programming language. we have a
 
 Kade-Engine has a brand new chart editor. Its a bit confusing! so check out our guide for info on the new chart editor [here!](https://github.com/kadedevteam/Kade-Engine-Offical/wiki/A3-Learning-The-Chart-Editor)
 
+This Wiki wasnt made alone! check out the contributers and the devs of kade-engine and the wiki [here](https://github.com/kadedevteam/Kade-Engine-Offical/wiki/A4-Credits-And-Contributers!)
+
 ### GUIDES (in reccomended order)!
 - Adding Custom Characters
 - Adding Custom Weeks
