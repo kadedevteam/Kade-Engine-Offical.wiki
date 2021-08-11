@@ -231,6 +231,4 @@ Compile your game to see changes!
 Hope this guide helps!
 [@KadeDevTeam!](https://github.com/kadedevteam)
 
-Compile your game to see changes!
-
 **IF I MISSED ANYTHING PLEASE FIX IT IN A PULL REQUEST**
